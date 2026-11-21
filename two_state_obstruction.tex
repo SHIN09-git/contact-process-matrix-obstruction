@@ -1,0 +1,651 @@
+% !TeX program = xelatex
+% 以 XeLaTeX 编译两遍。TeX Live / MiKTeX 的 ctex 与 AMS 宏包即可。
+% 稿件依据：PHY-CPB-07 的生成元判据、二维分类以及 2026-11-21 的空隙压缩证明。
+% 证据标注：文献背景为 LITERATURE，定义与模型约定为 KNOWN，
+% 本文全部编号命题与相应推导为 PROVED。无基于数值拟合的推论。
+\documentclass[UTF8,a4paper,11pt,scheme=plain]{ctexart}
+\usepackage[left=26mm,right=26mm,top=23mm,bottom=24mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={一维接触过程存活证书的二维矩阵乘积排除定理},pdfsubject={有统一上界的次调和存活证书},pdfauthor={}}
+\ctexset{section={format=\large\bfseries\raggedright,name={},number=\arabic{section},
+  aftername=\quad,beforeskip=2.4ex plus .4ex,afterskip=.8ex plus .2ex}}
+\newtheoremstyle{cn}{.60\baselineskip}{.34\baselineskip}{\normalfont}{}{\bfseries}{}{.7em}{}
+\theoremstyle{cn}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{corollary}{推论}
+\theoremstyle{plain}
+\newtheorem{entheorem}{Theorem}
+\newtheorem{enlemma}{Lemma}
+\newtheorem{encorollary}{Corollary}
+\renewcommand{\proofname}{证明}
+\renewcommand{\refname}{参考文献}
+\linespread{1.075}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{1.5em}
+\allowdisplaybreaks[2]
+\newcommand{\F}{\mathcal F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\diag}{\operatorname{diag}}
+
+\newcommand{\paperreferences}[1]{%
+  \begin{thebibliography}{9}\small
+  \bibitem{#1HL1978}
+  R. Holley and T. M. Liggett.
+  The survival of contact processes.
+  \emph{Annals of Probability} \textbf{6} (1978), 198--206.
+  \href{https://doi.org/10.1214/aop/1176995567}{doi:10.1214/aop/1176995567}.
+  \bibitem{#1Liggett1995}
+  T. M. Liggett.
+  Improved upper bounds for the contact process critical value.
+  \emph{Annals of Probability} \textbf{23} (1995), 697--723.
+  \href{https://doi.org/10.1214/aop/1176988285}{doi:10.1214/aop/1176988285}.
+  \end{thebibliography}}
+
+\begin{document}
+\pdfbookmark[0]{中文}{edition-zh}
+\begin{center}
+  {\sffamily\bfseries\fontsize{20}{27}\selectfont 一维接触过程存活证书的二维矩阵乘积排除定理\par}
+  \vspace{.55em}
+  {\small 研究短稿\quad 2026 年 11 月 21 日\qquad\hyperlink{edition-en.0}{English version}}
+\end{center}
+\vspace{.35em}
+\noindent\textbf{摘要}\quad
+在整数格的最近邻接触过程中，设恢复率为 $1$，每个感染邻居的感染率为
+$\lambda>1/2$。把有限感染集写成一个二进制字，用两个固定实矩阵的乘积及左右边界向量读出字值 $G(A)$，
+并令 $h(A)=G(\varnothing)-G(A)$。我们证明，在两端补零不改变表示的边界条件下，
+若矩阵为 $2\times2$、$h$ 有统一上界，且对每个非空有限集均有 $Lh\ge0$，
+则 $h$ 处处非正。这一结论允许矩阵元取负、矩阵奇异以及任意符号的空集字值。
+证明还给出一条不依赖矩阵表示的必要条件。若有统一上界、在空集取零的平移不变次调和函数
+能证明存活，它在某个不连通构型上的值必然大于它在同点数连续区间上的值。
+
+\section{模型与主定理}
+
+记 $\F$ 为 $\Z$ 的有限子集全体。每个感染点以速率 $1$ 恢复，
+每条从感染点指向健康近邻的有向边以速率 $\lambda$ 传播感染。
+若 $A\in\F$ 是当前感染集，则生成元为
+\begin{equation}\label{eq:generator}
+\begin{split}
+(Lh)(A)={}&\sum_{x\in A}\bigl[h(A\setminus\{x\})-h(A)\bigr]\\
+ &+\lambda\sum_{x\in A}\ \sum_{\substack{y\notin A\\ |y-x|=1}}
+       \bigl[h(A\cup\{y\})-h(A)\bigr].
+\end{split}
+\end{equation}
+空集是吸收态。$(Lh)(A)$ 是从 $A$ 出发时 $h$ 的瞬时期望变化率，称为漂移。
+$Lh\ge0$ 的函数称为次调和函数。本文称 $h:\F\to\mathbb R$ 为\textbf{存活证书}，如果
+$h(\varnothing)=0$、$H=\sup_{A\in\F}h(A)<\infty$、在全部非空有限集上 $Lh\ge0$，
+并且至少在一个有限集上 $h>0$。
+
+这一定义来自次调和函数的存活判据。事实上，由 $H-h\ge0$ 和 $L(H-h)\le0$，
+将过程停在感染集首次越出 $[-m,m]$ 的时刻，应用 Dynkin 公式。
+有限初态下，总出生率至多为 $2\lambda |A|$，故过程不爆炸。
+令 $m\to\infty$，由 Fatou 引理可得 $h(A)\le \E_A h(A_t)$。
+于是对每个满足 $h(A)>0$ 的初态，
+\[
+  \Prob_A(A_t\ne\varnothing)\ \ge\ h(A)/H>0
+\]
+一致地对所有 $t$ 成立。令 $t\to\infty$ 即得正的永久存活概率。
+Holley 与 Liggett 的存活证明利用了与点过程空集概率有关的不等式，
+Liggett 后来用更精细的构造改进了临界值的上界
+\cite{HL1978,Liggett1995}。本文研究上述函数判据在矩阵乘积表示下的限制。
+
+取实方阵 $C,M$、行向量 $\ell^\top$ 和列向量 $r$，满足
+\begin{equation}\label{eq:boundary}
+ \ell^\top C=\ell^\top,\qquad Cr=r .
+\end{equation}
+记 $N_0=C,\ N_1=M$。对包含 $A$ 的整数区间 $[i,j]$，令
+\begin{equation}\label{eq:word}
+ G(A)=\ell^\top N_{\mathbf1_A(i)}\cdots N_{\mathbf1_A(j)}r,\qquad
+ b_0=G(\varnothing)=\ell^\top r,\qquad h(A)=b_0-G(A).
+\end{equation}
+由 \eqref{eq:boundary}，在字的两端补零不改变其值，故 \eqref{eq:word}
+与所取区间无关，并且平移不变。下文也用 $G(W)$、$h(W)$ 表示二进制字 $W$ 的值。
+
+\begin{theorem}\label{thm:main}
+设 $1/2<\lambda<\infty$，$C,M$ 为任意实 $2\times2$ 矩阵。若
+\eqref{eq:boundary}--\eqref{eq:word} 定义的 $h$ 有统一上界，并在每个非空
+$A\in\F$ 上满足 $Lh(A)\ge0$，则对所有 $A\in\F$ 都有 $h(A)\le0$。
+\end{theorem}
+
+例如，两个感染点相隔 $k$ 个空位时，两点集的函数值为
+\[
+  h(\{0,k+1\})=b_0-\ell^\top M C^k M r, \qquad k\ge0 .
+\]
+改变 $k$ 就能在点数固定时检验同一组矩阵。统一上界须对所有空隙长度同时成立。
+
+\newpage
+\section{区间比较与边界归约}
+
+记 $I_n=\{1,\ldots,n\}$，$I_0=\varnothing$。先证明一个不涉及矩阵的引理。
+
+\begin{lemma}[区间比较]\label{lem:interval}
+设 $0<\lambda<\infty$。平移不变函数 $h$ 有统一上界，$h(\varnothing)=0$，
+并满足 $Lh\ge0$。若每个非空有限集都满足 $h(A)\le h(I_{|A|})$，则 $h\le0$。
+\end{lemma}
+\begin{proof}
+令 $u_n=h(I_n)$。从 $I_n$ 恢复任意一点，所得函数值至多为 $u_{n-1}$。
+向外感染的格点只有两个，每端速率为 $\lambda$，所得函数值均为 $u_{n+1}$。
+这也包括 $n=1$，其恢复目标为 $I_0$。故
+\[
+  0\le (Lh)(I_n)\le n(u_{n-1}-u_n)+2\lambda(u_{n+1}-u_n).
+\]
+令 $d_n=u_n-u_{n-1}$，便有 $d_{n+1}\ge nd_n/(2\lambda)$。
+若 $d_m>0$，则
+$d_{m+j}\ge d_m(m+j-1)!/((m-1)!(2\lambda)^j)$，从而 $u_n$ 无上界。
+故 $u_n\le u_0=0$，结论成立。
+\end{proof}
+
+特别地，如果在任意两段字 $U,V$ 中间移除空隙都使 $h$ 增加或持平，
+反复移除空隙就给出引理的区间比较条件。它的逆否命题说明，每个平移不变存活证书
+都存在某个不连通的 $A$，使 $h(A)>h(I_{|A|})$。
+
+现在证明定理~\ref{thm:main}。任一边界向量为零时 $h=0$。设两者均非零。
+若 $b_0=0$，则 $\ker\ell^\top=\operatorname{span}(r)$，而 $C-I$ 的像包含于
+此直线且 $(C-I)r=0$。故 $(C-I)^2=0$，$C^k=I+k(C-I)$。
+对任意 $U,V$，有 $h(U0^kV)=s_0+s_1 k$。统一上界迫使 $s_1\le0$，
+由引理~\ref{lem:interval} 得证。
+
+设 $b_0\ne0$。取 $r$ 和 $\ker\ell^\top$ 中一个非零向量作基，后者张成
+$C$ 的不变直线。令 $e=(1,0)^\top$，则在此基下
+\begin{equation}\label{eq:normal}
+ C=\diag(1,t),\qquad M=\begin{pmatrix}a&b\\c&d\end{pmatrix},
+ \qquad g(W)=G(W)/b_0=e^\top N_W e,\qquad h=b_0(1-g),
+\end{equation}
+其中 $N_W$ 是按字序取得的矩阵乘积。若 $t=1$，或若 $bc=0$（两矩阵同为上三角或同为下三角），
+字值只依赖点数。若 $t>1$ 或 $t<-1$，则 $h(U0^kV)=s_0+s_1 t^k$。
+上有界在前者迫使 $s_1\le0$，在后者迫使 $s_1=0$。这几种情形均由引理~\ref{lem:interval} 排除。
+
+余下 $-1\le t<1$ 且 $bc\ne0$。令 $P=ee^\top$。当 $|t|<1$ 时 $C^k\to P$。
+当 $t=-1$ 时 $(C^k+C^{k+1})/2=P$。在用空隙分开的多段字之间，前者可令各空隙趋长，
+后者可独立选取每个空隙的长度为 $k$ 或 $k+1$ 并取平均。两种办法都可在相应乘积中插入 $P$，
+因而得到各段 $g$ 值的乘积。若 $b_0<0$，$h$ 的统一上界给出 $g$ 的统一上界。
+一旦有 $g(W)>1$，对 $m$ 个相同副本作上述操作，$g(W)^m$ 也要受同一上界约束，矛盾。
+故 $g\le1$ 及 $h\le0$。
+
+以下只须处理 $b_0>0$。除以 $b_0$ 后可设 $h=1-g$，此时 $g$ 有统一下界且
+$Lg\le0$。这个正比例归一化不改变漂移方向。
+
+\section{对称和秩一情形}
+
+\noindent\textbf{可对称化情形。}
+若 $bc>0$，在 \eqref{eq:normal} 中作对角相似变换
+$S=\diag(1,\sqrt{c/b})$，则 $C,e$ 及边界读值不变，$S^{-1}MS$ 为实对称矩阵。
+用 $M$ 表示变换后的矩阵。取 $q=1/(2\lambda)$、$p=1-q$，
+在 $I_n$ 中以概率 $p$ 独立选每个点组成 $A$。令
+$B=qC+pM$、$\Delta=C-M$。对 $n\ge2$，
+\begin{equation}\label{eq:bern}
+\E (Lg)(A)=pq\sum_{j=0}^{n-2}e^\top B^j\Delta^2B^{n-2-j}e
+       +p\,e^\top\Delta(I-2\lambda M)B^{n-1}e .
+\end{equation}
+每个位置的平均恢复项插入 $p\Delta$。区间内每条无向边有两个感染方向，
+合计插入 $-\lambda pq(M\Delta+\Delta M)$。由矩阵的对称性，两端的向外感染贡献相等，
+合计为 $-2\lambda p\,e^\top\Delta M B^{n-1}e$。在内部感染项中代入 $M=B-q\Delta$，
+再用 $2\lambda q=1$ 合并恢复项，即得 \eqref{eq:bern}。
+
+\newpage
+对称矩阵 $B$ 有非零非对角元，因此有两个不同实特征值，且 $e$ 在两条特征线上的
+正交投影 $P_\rho e$ 均非零。对每个特征值 $\rho$，$v_\rho=\Delta P_\rho e\ne0$。
+否则 $P_\rho e$ 也是 $C$ 的特征向量，而 $t\ne1$ 时 $C$ 的两条特征线均为坐标轴，
+与 $B$ 的非零非对角元矛盾。令 $R_0=\max_\rho|\rho|>0$，把谱分解代入 \eqref{eq:bern}。
+对于偶数 $n\to\infty$，其右端等于
+\[
+ pq(n-1)R_0^{\,n-2}\sum_{|\rho|=R_0}\|v_\rho\|^2+O(R_0^{\,n-2}).
+\]
+事实上，不同根 $\rho,\sigma$ 的交叉项含有
+$\sum_{j=0}^{n-2}\rho^j\sigma^{n-2-j}=(\rho^{n-1}-\sigma^{n-1})/(\rho-\sigma)$，
+没有因子 $n-1$。模较小的同根项和边界项也都落在余项内。
+这样大偶数 $n$ 上的平均漂移严格为正，与逐构型的 $Lg\le0$ 矛盾。
+
+\medskip\noindent\textbf{非对角元异号的秩一情形。}
+设 $bc<0$ 且 $\det M=0$，则 $ad=bc<0$。写 $M=xy^\top$。
+对于含有 $n\ge1$ 个感染点的字，设相邻感染点之间的空位数为 $k_1,\ldots,k_{n-1}$。
+由于 $MC^kM=(y^\top C^k x)M=\tr(C^k M)M$，有
+\[
+ g(A)=a\prod_{i=1}^{n-1} v(k_i),\qquad v(k)=a+dt^k .
+\]
+若 $a<0$，则所有 $|v(k)|\le1$，否则把同一空隙重复偶数次就使 $g$ 无下界。
+于是单点取得全局最小值 $a$。它可恢复为空集，而 $g(\varnothing)=1>a$，故单点的 $Lg>0$。
+
+若 $a>0$，则 $d<0$，所有 $v(k)\ge v(0)=s=a+d$。
+若 $s\ge0$，把空隙全部消去只会减小或保持 $g$，故由引理~\ref{lem:interval} 得 $h\le0$。
+若 $s<0$，则仍有所有 $|v(k)|\le1$，否则重复偶数个该因子再添一个负因子 $s$，
+便违反 $g$ 的下界。此时任何负的因子乘积都至少为 $s$，因为可抽出其中一个负因子，
+其余因子的乘积介于 $0$ 和 $1$ 之间。因此相邻两点取得全局最小值 $as<0$，
+任何一次恢复均使值升至 $a>0$，与 $Lg(I_2)\le0$ 矛盾。
+
+\section{非对角元异号的可逆情形}
+
+只剩 $bc<0$、$\det M\ne0$ 和 $-1\le t<1$。下面先从漂移条件得到字值的正性，
+再利用连续区间序列确定 $M$ 的谱。
+
+\begin{lemma}\label{lem:positive}
+在上述情形下，若 $Lg\le0$，则 $g(A)>0$ 对所有 $A\in\F$ 成立。
+\end{lemma}
+\begin{proof}
+取两个非空构型 $A,B'$，在各自编码字的两端先补一个零，以容纳任何一次边界出生。
+再在两段之间插入足够多的空位。此时每一次跃迁只改变一段，速率与该段单独演化时相同。
+对漂移使用第 2 节的长空隙极限，或在 $t=-1$ 时对相邻的两种空隙长度取平均。
+相应中央因子为 $ee^\top$，故
+\[
+      g(B')(Lg)(A)+g(A)(Lg)(B')\le0 .
+\]
+如有 $g(B')<0$，先取 $A=B'$ 得 $(Lg)(B')=0$，然后取任意 $A$ 得 $Lg(A)=0$。
+
+下面排除 $Lg\equiv0$。令 $g_n=e^\top M^n e$、$R(x)=(xI-M)^{-1}$、
+$F(x)=e^\top R(x)e$、$\Delta=C-M$。区间内每次恢复将一个 $M$ 替换为 $C$，
+两端各以速率 $\lambda$ 使区间增大。因此
+\begin{align}
+ (Lg)(I_n)&=\sum_{j=0}^{n-1} e^\top M^j\Delta M^{n-1-j}e
+                      +2\lambda(g_{n+1}-g_n), \label{eq:intervalg}\\
+ \sum_{n\ge1}\frac{(Lg)(I_n)}{x^{n+1}}
+   &=e^\top R(x)\Delta R(x)e
+       +2\lambda\left[(x-1)F(x)-1+\frac{1-a}{x}\right]. \label{eq:resolv}
+\end{align}
+第二式由 $R(x)=\sum_{j\ge0}M^j/x^{j+1}$ 得到，对每个 $x$ 大于 $M$ 的谱半径成立。
+若所有漂移为零，\eqref{eq:resolv} 的右端作为有理函数恒为零。
+因 $M$ 可逆，$R,F$ 在 $x=0$ 都正则，故 $1-a=0$。但这时
+$(Lg)(I_1)=1-a+2\lambda(a^2+bc-a)=2\lambda bc\ne0$，矛盾。
+可知所有字值非负。若某个非空 $A$ 的值为零，则 $(Lg)(A)$ 是非负项的和且至多为零。
+逐点恢复会使每个后继仍取零值，直至空集，与 $g(\varnothing)=1$ 矛盾。
+\end{proof}
+
+\newpage
+\begin{lemma}\label{lem:roots}
+$M$ 的两个特征值均为实数，可记为 $\theta,\phi$，使得
+$\theta>0$、$-\theta\le\phi\le\theta$ 且 $a>\theta$。
+\end{lemma}
+\begin{proof}
+记 $T=\tr M$、$D=\det M$、$P(x)=x^2-Tx+D$。
+由引理~\ref{lem:positive}，$r_n=g_{n+1}/g_n>0$，特别地 $r_0=a>0$。
+Cayley--Hamilton 恒等式给出 $r_{n+1}=T-D/r_n$，且 $r_1-r_0=bc/a<0$。
+当 $D>0$ 时，递推右端关于 $r_n$ 严格递增，故 $r_n$ 严格下降。
+由 $r_{n+1}>0$ 得 $T>0$ 以及 $r_n>D/T$。正极限是 $P$ 的一个根，另一个根也为正。
+因 $a$ 大于该极限而 $P(a)=-bc>0$，$a$ 必大于较大的根。此论证包括重根。
+
+当 $D<0$ 时，两根满足 $\phi<0<\theta$，由 $a>0$ 和 $P(a)>0$ 仍有 $a>\theta$。
+若 $|\phi|>\theta$，则
+$g_n=[(a-\phi)\theta^n+(\theta-a)\phi^n]/(\theta-\phi)$
+在充分大的偶数 $n$ 上为负，与正性矛盾。
+\end{proof}
+
+令 $\alpha=a-\theta>0$、$\beta=\theta-d$。由迹和特征方程，
+$\beta-\alpha=\theta-\phi\ge0$ 且 $\alpha\beta=-bc>0$。
+
+\medskip\noindent\textbf{排除 $\theta<1$。}
+令 $H_\theta=\adj(\theta I-M)$。这个矩阵秩为一，$H_\theta M=\theta H_\theta$，
+两个对角元为 $\beta,-\alpha$。秩一恒等式
+$H_\theta\Delta H_\theta=\tr(H_\theta\Delta)H_\theta$ 给出
+\[
+ e^\top H_\theta\Delta H_\theta e
+ =\beta\big[(1-\theta)(\theta-\phi)+(1-t)\alpha\big]>0 .
+\]
+令 $m$ 为 $\theta$ 的重数。当 $x\downarrow\theta$ 时，
+\eqref{eq:resolv} 中 $e^\top R\Delta R e$ 的分母为 $P(x)^2$，
+分子趋于上式的正值，故以 $2m$ 阶极点趋于正无穷。
+其余项在 $\theta>0$ 处至多为 $m$ 阶。由引理~\ref{lem:roots}，
+$x>\theta$ 就在左端级数的收敛域内。右端在 $\theta$ 右侧足够近处严格为正，
+左端却是非正项的和，矛盾。
+
+\medskip\noindent\textbf{处理 $\theta\ge1$。}
+置 $u=\sqrt{-bc}$，以 $S=\diag(1,u/b)$ 作对角相似变换，可取
+$M=\bigl(\begin{smallmatrix}a&u\\-u&d\end{smallmatrix}\bigr)$，而 $C$ 和 $e$ 不变。
+令 $J=\diag(1,-1)$。由 $M^\top J=JM$ 和 Cayley--Hamilton 恒等式，
+\[
+ M^\top JM-\theta^2J
+  =(\theta+\phi)J(M-\theta I)
+  =(\theta+\phi)\begin{pmatrix}\alpha&u\\u&\beta\end{pmatrix}
+  \succeq0 .
+\]
+最后一个不等式利用 $\theta+\phi\ge0$ 及 $\alpha\beta=u^2$。
+又因 $a-d=\alpha+\beta\ge2u$、$a+d=\theta+\phi\ge0$，有 $a\ge u$。
+因此锥 $\{(z_1,z_2):z_1\ge|z_2|\}$ 中的向量经 $M$ 变换后，第一坐标仍非负，
+二次型 $z_1^2-z_2^2$ 的值至少为原值的 $\theta^2$ 倍。由 $\theta\ge1$，其像仍在锥内。
+矩阵 $C=\diag(1,t)$ 也保持此锥且不减小该二次型。从 $e$ 出发读任意矩阵乘积，
+终点仍在锥内，且二次型至少为 $1$。故第一坐标 $g(A)\ge1$，从而 $h(A)\le0$。
+至此，定理~\ref{thm:main} 的所有情形均已证明。 \hfill$\square$
+
+\section{适用范围}
+
+一维实矩阵表示可用直和嵌入二维，因此在定理的参数范围内，一个有效的有限维实矩阵乘积
+存活证书至少需要三维。区间比较还排除了任意维数中的一类空位矩阵。
+
+\begin{corollary}\label{cor:spectrum}
+设 $0<\lambda<\infty$，并保留 \eqref{eq:boundary}--\eqref{eq:word} 的定义。
+若有 $t>1$ 使 $(C-I)(C-tI)=0$，则任何有统一上界且满足 $Lh\ge0$ 的 $h$ 都处处非正。
+\end{corollary}
+\begin{proof}
+由于多项式的两根不同，有 $C^k=P_1+t^k P_t$，其中 $P_1,P_t$ 是相应的谱投影，
+允许某个投影为零。故 $h(U0^kV)=s_0+s_1t^k$。上界强制 $s_1\le0$，
+再用引理~\ref{lem:interval} 即可。
+\end{proof}
+
+三维空位矩阵可以有三个不同的特征值，也可以有非平凡 Jordan 块。
+在 \eqref{eq:boundary} 的边界条件下，能否构造出三维存活证书，是本文留下的问题。
+
+\paperreferences{}
+
+\clearpage
+\pdfbookmark[0]{English}{edition-en}
+\setcounter{section}{0}
+\setcounter{equation}{0}
+\renewcommand*{\theHsection}{en.\arabic{section}}
+\renewcommand*{\theHequation}{en.\arabic{equation}}
+\renewcommand{\proofname}{Proof}
+\renewcommand{\refname}{References}
+\setlength{\parindent}{1.5em}
+
+\begin{center}
+  {\sffamily\bfseries\fontsize{17}{22}\selectfont
+   No two-dimensional matrix-product survival certificates\\
+   for the one-dimensional contact process\par}
+  \vspace{.55em}
+  {\small Research note\quad 21 November 2026\qquad\hyperlink{edition-zh.0}{Chinese version}}
+\end{center}
+\vspace{.35em}
+\noindent\textbf{Abstract.}\quad
+Consider the nearest-neighbor contact process on $\Z$ with recovery rate $1$ and infection rate
+$\lambda>1/2$ per infected neighbor. Encode a finite infected set $A$ as a binary word and
+evaluate it as a product of two fixed real matrices between boundary vectors. Write $G(A)$ for
+this value and $h(A)=G(\varnothing)-G(A)$. Under boundary conditions that permit zero padding at
+either end, we prove that if the matrices are $2\times2$ and $h$ is bounded above and
+subharmonic, then $h(A)\le0$ for every finite $A$. The theorem allows signed entries, singular
+matrices, and any value of $G(\varnothing)$. The proof also shows that every translation-invariant
+survival certificate, regardless of its representation, takes a larger value on some disconnected
+set than on an interval of the same cardinality.
+
+\section{The process and the main theorem}
+
+Let $\F$ be the family of finite subsets of $\Z$. An infected site recovers at rate $1$ and
+infects each healthy neighbor at rate $\lambda$. On $A\in\F$ the generator acts by
+\begin{equation}\label{en:eq:generator}
+\begin{split}
+(Lh)(A)={}&\sum_{x\in A}\bigl[h(A\setminus\{x\})-h(A)\bigr]\\
+ &+\lambda\sum_{x\in A}\ \sum_{\substack{y\notin A\\ |y-x|=1}}
+       \bigl[h(A\cup\{y\})-h(A)\bigr].
+\end{split}
+\end{equation}
+The empty set is absorbing. The drift $(Lh)(A)$ is the instantaneous rate of change in the
+expected value of $h$ starting from $A$. A function is subharmonic if $Lh\ge0$.
+We call $h:\F\to\mathbb R$ a \emph{survival certificate} if $h(\varnothing)=0$,
+$H=\sup_{A\in\F}h(A)<\infty$, $Lh(A)\ge0$ for every nonempty $A\in\F$, and
+$h(A)>0$ for at least one $A$.
+
+To see why these conditions imply survival, write $A_t$ for the infected set at time $t$.
+Apply Dynkin's formula to the nonnegative superharmonic function $H-h$, stopping at the
+first infection outside $[-m,m]$. From a finite initial set the process is nonexplosive, since
+the total birth rate is at most $2\lambda|A|$ in state $A$. Letting $m\to\infty$ and applying
+Fatou's lemma gives $h(A)\le\E_A h(A_t)$. Consequently, whenever $h(A)>0$,
+\[
+  \Prob_A(A_t\ne\varnothing)\ \ge\ h(A)/H>0
+\]
+for all $t$. Letting $t\to\infty$ gives a positive probability of survival forever.
+
+Take two real square matrices $C,M$, a row vector $\ell^\top$, and a column vector $r$ such that
+\begin{equation}\label{en:eq:boundary}
+ \ell^\top C=\ell^\top,\qquad Cr=r .
+\end{equation}
+Set $N_0=C$ and $N_1=M$. On any integer interval $[i,j]$ containing $A$, define
+\begin{equation}\label{en:eq:word}
+ G(A)=\ell^\top N_{\mathbf1_A(i)}\cdots N_{\mathbf1_A(j)}r,\qquad
+ b_0=G(\varnothing)=\ell^\top r,\qquad h(A)=b_0-G(A).
+\end{equation}
+By~\eqref{en:eq:boundary}, padding either end of the word with zeros preserves its value.
+Thus~\eqref{en:eq:word} is independent of the enclosing interval and is translation invariant.
+We also write $G(W)$ and $h(W)$ for the values of a binary word $W$.
+
+\begin{entheorem}\label{en:thm:main}
+Let $1/2<\lambda<\infty$, and let $C,M$ be any real $2\times2$ matrices.
+If the function $h$ defined by~\eqref{en:eq:boundary}--\eqref{en:eq:word}
+is bounded above and satisfies $Lh(A)\ge0$ for every nonempty $A\in\F$, then
+$h(A)\le0$ for every $A\in\F$.
+\end{entheorem}
+
+For example, two infected sites with $k$ vacant sites between them give
+\[
+  h(\{0,k+1\})=b_0-\ell^\top M C^k M r, \qquad k\ge0 .
+\]
+Varying $k$ tests the same matrices at fixed cardinality. A single upper bound must hold
+for every gap length.
+
+Holley and Liggett used inequalities for the avoidance probabilities of point processes
+in their survival proof~\cite{en:HL1978}. Liggett later improved the upper bound on the
+critical value~\cite{en:Liggett1995}. Theorem~\ref{en:thm:main} concerns the restrictions
+that a matrix-product representation places on the subharmonic criterion.
+
+\section{Interval comparison and reduction of the boundary data}\label{en:sec:reduction}
+
+Write $I_n=\{1,\ldots,n\}$ and $I_0=\varnothing$.
+
+\begin{enlemma}[Interval comparison]\label{en:lem:interval}
+Let $0<\lambda<\infty$. Suppose $h$ is translation invariant and bounded above, with
+$h(\varnothing)=0$ and $Lh\ge0$. If $h(A)\le h(I_{|A|})$ for every nonempty finite set
+$A$, then $h\le0$ everywhere.
+\end{enlemma}
+\begin{proof}
+Put $u_n=h(I_n)$. After any recovery in $I_n$, the value of $h$ is at most $u_{n-1}$.
+The two possible births extend the interval at rate $\lambda$ at each end and both give
+value $u_{n+1}$. This also holds for $n=1$, when the recovery leads to $I_0$. Hence
+\[
+  0\le (Lh)(I_n)\le n(u_{n-1}-u_n)+2\lambda(u_{n+1}-u_n).
+\]
+For $d_n=u_n-u_{n-1}$ it follows that $d_{n+1}\ge nd_n/(2\lambda)$. If $d_m>0$ for some $m$,
+then $d_{m+j}\ge d_m(m+j-1)!/((m-1)!(2\lambda)^j)$, so $u_n$ is unbounded above.
+Thus $u_n\le u_0=0$, which proves the claim.
+\end{proof}
+
+If closing a gap between any two words $U,V$ can only increase $h$ or leave it unchanged,
+closing all gaps gives the hypothesis of Lemma~\ref{en:lem:interval}. In particular, every
+translation-invariant survival certificate must have $h(A)>h(I_{|A|})$ on some disconnected $A$.
+
+We now prove Theorem~\ref{en:thm:main}. If either boundary vector vanishes, then $h=0$.
+Assume both are nonzero. If $b_0=0$, then $\ker\ell^\top=\operatorname{span}(r)$. The range
+of $C-I$ lies in this line and $(C-I)r=0$. Hence $(C-I)^2=0$ and $C^k=I+k(C-I)$.
+For fixed $U,V$ the value $h(U0^kV)=s_0+s_1 k$ is bounded above in $k$, so $s_1\le0$.
+Closing gaps and applying Lemma~\ref{en:lem:interval} gives $h\le0$.
+
+Suppose $b_0\ne0$. Choose $r$ as the first basis vector and take the second in the
+$C$-invariant line $\ker\ell^\top$. With $e=(1,0)^\top$, this gives
+\begin{equation}\label{en:eq:normal}
+ C=\diag(1,t),\qquad M=\begin{pmatrix}a&b\\c&d\end{pmatrix},
+ \qquad g(W)=G(W)/b_0=e^\top N_W e,\qquad h=b_0(1-g),
+\end{equation}
+where $N_W$ is the product in word order. If $t=1$, or if $bc=0$ so that both matrices
+are upper triangular or both are lower triangular, the word value depends only on the number
+of infected sites. For $t>1$ or $t<-1$, write $h(U0^kV)=s_0+s_1t^k$. Boundedness above
+forces $s_1\le0$ when $t>1$ and $s_1=0$ when $t<-1$. Lemma~\ref{en:lem:interval} applies
+in each case.
+
+It remains to consider $-1\le t<1$ and $bc\ne0$. Set $P=ee^\top$. If $|t|<1$, then
+$C^k\to P$. If $t=-1$, then $(C^k+C^{k+1})/2=P$. For a product of several words separated by
+gaps, let all gaps tend to infinity in the first case. In the second case, independently
+average each gap over lengths $k$ and $k+1$ with equal weights. Both operations insert $P$
+between words and yield the product of their $g$ values. If $b_0<0$, the uniform upper bound
+on $h$ gives one on $g$. Applying the operation to $m$ copies of a word $W$ gives $g(W)^m$
+with the same upper bound for all $m$. Hence $g(W)\le1$ for every $W$, and $h\le0$.
+
+We may now assume $b_0>0$. Dividing $h$ by $b_0$ gives $h=1-g$, with $g$ bounded below
+and $Lg\le0$.
+
+\section{The symmetrizable and rank-one cases}
+
+\noindent\textbf{The symmetrizable case.}
+If $bc>0$, take $S=\diag(1,\sqrt{c/b})$ in~\eqref{en:eq:normal}.
+The matrix $S^{-1}MS$ is symmetric, and this change of basis preserves $C$ and both
+boundary vectors. Denote the transformed matrix again by $M$. Set $q=1/(2\lambda)$ and
+$p=1-q$. Form $A$ by including each site of $I_n$ independently with probability $p$.
+Write $B=qC+pM$ and $\Delta=C-M$. For $n\ge2$,
+\begin{equation}\label{en:eq:bern}
+\E (Lg)(A)=pq\sum_{j=0}^{n-2}e^\top B^j\Delta^2B^{n-2-j}e
+       +p\,e^\top\Delta(I-2\lambda M)B^{n-1}e .
+\end{equation}
+At a given site the expected recovery term inserts $p\Delta$. The two directions of infection
+along an internal edge together insert $-\lambda pq(M\Delta+\Delta M)$. By symmetry, the
+outward infections at the two ends contribute equally, giving
+$-2\lambda p\,e^\top\Delta M B^{n-1}e$ in total. Substituting $M=B-q\Delta$ into the
+internal-edge terms and using $2\lambda q=1$ to combine them with the recovery terms
+gives~\eqref{en:eq:bern}.
+
+The symmetric matrix $B$ has a nonzero off-diagonal entry, so it has two distinct real
+eigenvalues. For each eigenvalue $\rho$, the orthogonal projection $P_\rho e$ is nonzero.
+In fact $v_\rho=\Delta P_\rho e\ne0$. Otherwise $C=B+p\Delta$ would have $P_\rho e$ as an
+eigenvector. Since $t\ne1$, the eigenlines of $C$ are the coordinate axes, neither of which
+is invariant under $B$. Put $R_0=\max_\rho|\rho|>0$. As $n$ tends to infinity through even
+integers, the spectral expansion of the right-hand side of~\eqref{en:eq:bern} gives
+\[
+ pq(n-1)R_0^{\,n-2}\sum_{|\rho|=R_0}\|v_\rho\|^2+O(R_0^{\,n-2}).
+\]
+For distinct eigenvalues $\rho,\sigma$, the cross terms contain
+$\sum_{j=0}^{n-2}\rho^j\sigma^{n-2-j}=(\rho^{n-1}-\sigma^{n-1})/(\rho-\sigma)$.
+These terms, the diagonal terms of smaller modulus, and the boundary term are all
+$O(R_0^{\,n-2})$. The mean drift is therefore positive for all sufficiently large even
+$n$, contradicting $Lg\le0$ on every configuration.
+
+\medskip\noindent\textbf{Rank one with opposite off-diagonal signs.}
+Suppose $bc<0$ and $\det M=0$. Then $ad=bc<0$. Write $M=xy^\top$ and denote the gaps
+between successive infected sites by $k_1,\ldots,k_{n-1}$, where $n=|A|\ge1$ and each
+$k_i$ counts vacant sites. Since $MC^kM=(y^\top C^k x)M=\tr(C^k M)M$,
+\[
+ g(A)=a\prod_{i=1}^{n-1} v(k_i),\qquad v(k)=a+dt^k .
+\]
+If $a<0$, then $|v(k)|\le1$ for every $k$. Otherwise an even number of repetitions of
+that gap would make $g$ arbitrarily negative. A singleton thus attains the global minimum
+$a$. Its recovery leads to the empty set, where $g(\varnothing)=1>a$, so its drift is positive.
+
+If $a>0$, then $d<0$ and $v(k)\ge v(0)=s=a+d$ for all $k$. If $s\ge0$, closing all gaps
+can only decrease $g$ or leave it unchanged, and Lemma~\ref{en:lem:interval} gives $h\le0$.
+If $s<0$, we again have $|v(k)|\le1$ for all $k$. Indeed, an even number of copies of any
+factor with modulus greater than one, followed by one factor $s$, would violate the lower
+bound on $g$. Any negative product of factors is at least $s$, since removing one negative
+factor leaves a product in $[0,1]$. Two adjacent sites therefore attain the global minimum
+$as<0$. Either recovery raises the value to $a>0$, contradicting $Lg(I_2)\le0$.
+
+\newpage
+\section{Invertible matrices with opposite off-diagonal signs}
+
+We are left with $bc<0$, $\det M\ne0$, and $-1\le t<1$. The drift condition first gives
+positivity of all word values. The values on intervals then restrict the spectrum of $M$.
+
+\begin{enlemma}\label{en:lem:positive}
+Under these assumptions, $Lg\le0$ implies $g(A)>0$ for every $A\in\F$.
+\end{enlemma}
+\begin{proof}
+Take two nonempty configurations $A,B'$. Pad the word for each with one zero at each end,
+so that it contains the destination of any single outward birth. Separate the two words
+by a long gap. Each possible jump changes only one word, at the same rate as when that word
+stands alone. Apply the gap limit from Section~\ref{en:sec:reduction} to the drift, or
+average over two consecutive gap lengths when $t=-1$. Inserting $ee^\top$ in the gap gives
+\[
+      g(B')(Lg)(A)+g(A)(Lg)(B')\le0 .
+\]
+If $g(B')<0$, take $A=B'$ to obtain $(Lg)(B')=0$, then take arbitrary $A$ to obtain $Lg(A)=0$.
+
+To rule out $Lg\equiv0$, put $g_n=e^\top M^n e$, $R(x)=(xI-M)^{-1}$, $F(x)=e^\top R(x)e$,
+and $\Delta=C-M$. In $I_n$ each recovery replaces one copy of $M$ by $C$, and each end
+extends the interval at rate $\lambda$. Thus
+\begin{align}
+ (Lg)(I_n)&=\sum_{j=0}^{n-1} e^\top M^j\Delta M^{n-1-j}e
+                      +2\lambda(g_{n+1}-g_n), \label{en:eq:intervalg}\\
+ \sum_{n\ge1}\frac{(Lg)(I_n)}{x^{n+1}}
+   &=e^\top R(x)\Delta R(x)e
+       +2\lambda\left[(x-1)F(x)-1+\frac{1-a}{x}\right]. \label{en:eq:resolv}
+\end{align}
+The second identity follows by expanding $R(x)=\sum_{j\ge0}M^j/x^{j+1}$ for real $x$
+greater than the spectral radius of $M$. If all drifts vanished, the right-hand side
+of~\eqref{en:eq:resolv} would vanish identically as a rational function. Since $M$ is
+invertible, $R$ and $F$ are regular at $x=0$. The coefficient of $1/x$ then forces $a=1$.
+But at $a=1$ the singleton has drift
+$(Lg)(I_1)=1-a+2\lambda(a^2+bc-a)=2\lambda bc\ne0$.
+This proves $g\ge0$. If a nonempty set had value zero, its drift would be a sum of
+nonnegative terms and would also be at most zero. Every recovery would therefore lead to
+another zero. Successive recoveries reach the empty set, where $g(\varnothing)=1$, a contradiction.
+\end{proof}
+
+\begin{enlemma}\label{en:lem:roots}
+The eigenvalues of $M$ are real and can be denoted by $\theta,\phi$ so that
+$\theta>0$, $-\theta\le\phi\le\theta$, and $a>\theta$.
+\end{enlemma}
+\begin{proof}
+Write $T=\tr M$, $D=\det M$, and $P(x)=x^2-Tx+D$. By Lemma~\ref{en:lem:positive},
+$r_n=g_{n+1}/g_n>0$, in particular $r_0=a>0$. The Cayley--Hamilton identity gives
+$r_{n+1}=T-D/r_n$ and $r_1-r_0=bc/a<0$. If $D>0$, the map $r\mapsto T-D/r$ is strictly
+increasing on $r>0$, so $(r_n)$ decreases strictly. Since $r_{n+1}>0$, we have $T>0$
+and $r_n>D/T$. Its positive limit is a root of $P$, and the other root is positive as
+well. Since $a$ exceeds the limit and $P(a)=-bc>0$, $a$ exceeds the larger root. This
+includes the repeated-root case.
+
+If $D<0$, the roots satisfy $\phi<0<\theta$. Again $a>0$ and $P(a)>0$ imply $a>\theta$.
+If $|\phi|>\theta$, the formula
+$g_n=[(a-\phi)\theta^n+(\theta-a)\phi^n]/(\theta-\phi)$
+would give $g_n<0$ for all sufficiently large even $n$, contradicting positivity.
+\end{proof}
+
+Set $\alpha=a-\theta>0$ and $\beta=\theta-d$. The trace identity and the characteristic
+equation give $\beta-\alpha=\theta-\phi\ge0$ and $\alpha\beta=-bc>0$.
+
+\newpage
+\noindent\textbf{Excluding $\theta<1$.}
+Let $H_\theta=\adj(\theta I-M)$. This matrix has rank one, satisfies
+$H_\theta M=\theta H_\theta$, and has diagonal entries $\beta,-\alpha$.
+The rank-one identity $H_\theta\Delta H_\theta=\tr(H_\theta\Delta)H_\theta$ gives
+\[
+ e^\top H_\theta\Delta H_\theta e
+ =\beta\big[(1-\theta)(\theta-\phi)+(1-t)\alpha\big]>0 .
+\]
+Let $m$ be the multiplicity of $\theta$. In~\eqref{en:eq:resolv},
+$e^\top R\Delta R e$ has denominator $P(x)^2$, and its numerator tends to the positive
+quantity above as $x\downarrow\theta$. It therefore tends to $+\infty$ with a pole of order
+$2m$. All other terms have poles of order at most $m$ at $\theta>0$. By
+Lemma~\ref{en:lem:roots}, the series on the left converges whenever $x>\theta$.
+Its terms are nonpositive, whereas the right-hand side is positive for $x$ sufficiently
+close to $\theta$ from above. This rules out $\theta<1$.
+
+\medskip\noindent\textbf{The case $\theta\ge1$.}
+Set $u=\sqrt{-bc}$. Conjugation by $S=\diag(1,u/b)$ gives
+$M=\bigl(\begin{smallmatrix}a&u\\-u&d\end{smallmatrix}\bigr)$ and preserves $C$ and $e$.
+Let $J=\diag(1,-1)$. From $M^\top J=JM$ and the Cayley--Hamilton identity,
+\[
+ M^\top JM-\theta^2J
+  =(\theta+\phi)J(M-\theta I)
+  =(\theta+\phi)\begin{pmatrix}\alpha&u\\u&\beta\end{pmatrix}
+  \succeq0 .
+\]
+The last inequality follows from $\theta+\phi\ge0$, $\alpha,\beta>0$, and $\alpha\beta=u^2$.
+Also $a-d=\alpha+\beta\ge2u$ and $a+d=\theta+\phi\ge0$, so $a\ge u$.
+For $z$ in the cone $\{(z_1,z_2):z_1\ge|z_2|\}$, the first coordinate of $Mz$ is
+nonnegative. The quadratic form $z_1^2-z_2^2$ at $Mz$ is at least $\theta^2$ times
+its value at $z$. Thus $M$ preserves the cone and does not decrease the form there.
+The same holds for $C=\diag(1,t)$ because $|t|\le1$. Starting at $e$, any matrix word
+therefore gives a vector in the cone at which the form is at least $1$. Its first
+coordinate is $g(A)\ge1$, so $h(A)\le0$. This completes the proof of
+Theorem~\ref{en:thm:main}. \hfill$\square$
+
+\section{Scope of the obstruction}
+
+A direct sum embeds any one-dimensional real representation into dimension two. Thus, in
+the parameter range of Theorem~\ref{en:thm:main}, a finite-dimensional real matrix-product
+survival certificate must have dimension at least three. Interval comparison also rules out
+a class of vacant-site matrices in every dimension.
+
+\begin{encorollary}\label{en:cor:spectrum}
+Let $0<\lambda<\infty$ and retain the definitions
+in~\eqref{en:eq:boundary}--\eqref{en:eq:word}. If $(C-I)(C-tI)=0$ for some $t>1$,
+then every bounded-above $h$ of this form satisfying $Lh\ge0$ is everywhere nonpositive.
+\end{encorollary}
+\begin{proof}
+The polynomial has two distinct roots, so $C^k=P_1+t^k P_t$ for the corresponding spectral
+projections $P_1,P_t$, either of which may vanish. Thus $h(U0^kV)=s_0+s_1t^k$.
+The upper bound forces $s_1\le0$, and Lemma~\ref{en:lem:interval} applies.
+\end{proof}
+
+In dimension three the vacant-site matrix can have three distinct eigenvalues or a
+nontrivial Jordan block. Whether a three-dimensional representation satisfying
+the boundary conditions~\eqref{en:eq:boundary} can yield a survival certificate remains
+unresolved by this argument.
+
+\paperreferences{en:}
+\end{document}
