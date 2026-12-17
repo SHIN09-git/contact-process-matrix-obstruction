@@ -1,0 +1,2 @@
+120 exact shape/order increments, including 68 over-budget zeros
+15 explicit marker polynomials; 15 surviving monomials each contain all bridging marks
