@@ -1,0 +1,7 @@
+signed split and append identities 1080 622
+cyclic trace cancellations 840
+cubic coefficient and parity drift checks 245 896
+signed fast-vacancy example first positive drift 3 [0, 1, 2] 181588999996031/793800000000000
+signed spectral inequalities verified; rank-two finite reset verified
+matched-length source mixtures, multi-cell bounds, signed word replays 16 176 128
+source/target word length and exact comparison factor 11 3/4
