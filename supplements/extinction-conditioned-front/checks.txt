@@ -1,0 +1,2 @@
+228 exact killed-chain Doob total-rate identities, 8 signed jump-moment controls
+405 exact drift/hitting recurrence checks
