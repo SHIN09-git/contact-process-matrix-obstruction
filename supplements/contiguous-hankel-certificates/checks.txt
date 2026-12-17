@@ -1,0 +1,12 @@
+independent rational birth-cut enclosure rows 96
+independent rational span-cut enclosure rows 92
+renewal cutoff upper compared to inclusion-exclusion 512
+lambda span order sweeps outward_inverse_error_ppm strict_raw_robustness
+3 20 4 256 572751 1e-6
+4 20 5 128 700869 1e-9
+5 20 5 128 17538 1e-9
+8 20 6 64 40501 1e-13
+12 20 7 64 38928 1e-18
+20 20 8 64 483728 1e-24
+70 20 8 32 41 1e-31
+200 20 9 32 3276 1e-42
