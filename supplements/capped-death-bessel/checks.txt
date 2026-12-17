@@ -1,0 +1,4 @@
+165 exact series positions: Bessel ODE plus two Robin recurrences
+L=1, T=1/4: 52937/250000 <= zero-birth root <= 53213/250000
+L=1, T=1/2: 361119/1000000 <= zero-birth root <= 364891/1000000
+L=2, T=1/3: 3167/12500 <= zero-birth root <= 64001/250000
