@@ -1,0 +1,4 @@
+exact Schur complement; common coefficient positive; unique transition in (9.65, 9.66)
+330 exact degree-seven four-rate Newton grid controls
+180 exact degree-eight common-bias tensor grid controls
+2 exact independent long-interval increment controls
