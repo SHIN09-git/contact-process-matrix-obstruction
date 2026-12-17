@@ -1,0 +1,2 @@
+8520 exact oriented seam counts including jumps past entire intervals
+16 exact finite-window ratios and 17 count-flow inequalities (rings with immigration only as controls)
