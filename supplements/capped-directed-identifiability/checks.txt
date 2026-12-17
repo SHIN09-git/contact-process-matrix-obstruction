@@ -1,0 +1,4 @@
+60 exact arbitrary-set first and antisymmetric third generator jets
+11 exact highest-distance third-jet sentinel triple controls
+16 exact unrestricted fourth-jet sentinel triple controls
+9 exact isolated-path Möbius controls, including 3 unisolvent odd coefficients
