@@ -1,0 +1,3 @@
+60 exact unrestricted true-minus-no-birth affine Taylor controls
+28 exact true leading Hankel determinant controls (orders 2 to 4)
+12 exact true leading non-principal Hankel controls
