@@ -1,0 +1,3 @@
+five connected cubic motif cumulants exactly verified
+36 exact independent periodic cumulant profiles
+528 exact support triangle-incidence gradient controls
