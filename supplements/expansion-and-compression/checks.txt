@@ -1,0 +1,2 @@
+Cesaro two/three-fragment drift and shift identities 28 28 84
+compressed generators, convex choices, protected-block span losses 127 387 550
