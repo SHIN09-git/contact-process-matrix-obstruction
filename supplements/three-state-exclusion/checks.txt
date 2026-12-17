@@ -1,0 +1,4 @@
+fixed projection pairings 256 Jordan scaling checks 25
+plane quotient and scalar face drift checks 126
+island perturbation path bounds 450 6
+weighted mean inequalities and exact local two-factor edits 240 64
