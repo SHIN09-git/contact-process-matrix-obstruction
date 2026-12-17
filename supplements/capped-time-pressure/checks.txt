@@ -1,0 +1,2 @@
+36 exact finite-generator log-series checks through order 2
+18 exact periodic covariance-sum controls
