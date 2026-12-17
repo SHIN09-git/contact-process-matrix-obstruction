@@ -1,0 +1,3 @@
+135 exact rational-control failures of the two-flank necessary ratio
+11 exact fixed-gap tests with a vanishing prefactor
+84 exact full-rank Hilbert-type minors and 24 two-mode decimation controls
