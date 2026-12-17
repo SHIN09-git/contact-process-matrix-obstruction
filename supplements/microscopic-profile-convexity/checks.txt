@@ -1,0 +1,2 @@
+exact continuous centered-kernel variance 2/45
+180 exact finite-alphabet boundary and density-minorization controls
