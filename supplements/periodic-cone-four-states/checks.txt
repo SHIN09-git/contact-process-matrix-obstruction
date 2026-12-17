@@ -1,0 +1,5 @@
+nonexceptional square-ray triples 4
+reachable phase-line word evaluations 765
+fixed lower floor in cyclic source mixtures 120
+cyclic characteristic polynomial support checks 6
+forbidden expanding cyclic-spectrum checks 6
