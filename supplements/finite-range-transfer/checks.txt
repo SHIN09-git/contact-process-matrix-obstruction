@@ -1,0 +1,2 @@
+24 exact direct-vs-transfer controls including reflection and unused widths; 6 padded comparisons
+656 exact positive-bridge windows; 24 zero-memory/unused-width trace identities
