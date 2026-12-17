@@ -1,0 +1,2 @@
+18 exact cubic gap coefficients against the independent positive recurrence
+exact symmetric tilt mass, zero drift, covariance 3I, one-sided critical square 4/27
