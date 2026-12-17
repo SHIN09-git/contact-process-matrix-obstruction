@@ -1,0 +1,4 @@
+5819 exact clipped-block/triangular coefficient identities
+c=1: infimum of limit L*r_c/L in [8489119/10000000, 53057/62500]
+c=2: infimum of limit L*r_c/L in [290023/200000, 14501151/10000000]
+c=5: infimum of limit L*r_c/L in [5887901/2500000, 4710321/2000000]
