@@ -1,0 +1,4 @@
+153 exact first directional jet/rate-grid controls
+101 exact common-bias higher-jet/rate-grid controls
+75 exact degree-eight quartic cancellation controls for the singleton
+exact non-common-zero check of the adjusted cubic polynomials
