@@ -1,0 +1,2 @@
+7056 exact local refill rates via independent occupied-neighbor counts
+732 exact finite recurrence comparisons (refill against death-only and adjusted time)
