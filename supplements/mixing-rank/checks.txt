@@ -1,0 +1,3 @@
+5766 signed-coordinate gap comparisons
+3844 exact two-flank conditional comparisons
+20 exact periodic phase controls (ergodic does not imply mixing)
