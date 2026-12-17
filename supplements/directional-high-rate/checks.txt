@@ -1,0 +1,2 @@
+4 exact rational equations, 70 directional interval comparisons through second order
+304 exact directional endpoint refill-sum controls
