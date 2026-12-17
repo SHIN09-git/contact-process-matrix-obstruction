@@ -1,0 +1,2 @@
+12 exact stationary-current checks across 6 tested skip-capable gap configurations
+16604 exact weighted-envelope steps, 56 exact integrated-base controls
