@@ -1,0 +1,3 @@
+shifted phase-grid telescoping and parity checks 60
+spectral maximum checks on overlapping cone fibers 27
+inverse-vacancy terminal phase-scalar checks 255
