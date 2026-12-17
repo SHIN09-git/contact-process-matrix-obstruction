@@ -1,0 +1,3 @@
+1944 exact binomial thinning bounds
+4608 exact gate trajectories; 9 isolation and recovery-independence controls
+608 exact shifted-cube incidence counts
