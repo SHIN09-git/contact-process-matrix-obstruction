@@ -1,0 +1,4 @@
+4 exact rational identities, nonzero determinant at s=2/3, coefficient extraction identity
+765 exact sparse-versus-direct comparisons
+31 sparse contiguous second coefficients and 13 independent raw-recursion checks
+11 exact second determinant coefficients by independent column replacements
