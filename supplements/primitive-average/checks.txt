@@ -1,0 +1,4 @@
+expanding source dominates shorter empty target at length 10
+shared-left source uniform lower bound at length 1 2/5 single value 1/5
+common stationary scalar checks 256
+rank-one pairing and repeated-fixed Jordan controls 128
