@@ -1,0 +1,3 @@
+5120 exact signed-holding/gauge controls
+21 exact one-defect/degree-two/reflection finite-layer controls
+exact zero-tilt ordered-triple insertion integral 1/12
