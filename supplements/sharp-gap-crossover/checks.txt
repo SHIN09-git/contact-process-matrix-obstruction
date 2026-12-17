@@ -1,0 +1,2 @@
+130 ballot-profile checks, 260 non-singleton positivity/reflections, 23 gamma simplifications
+16 exact first rare-direction coefficients, 152 symmetry/positivity controls, 24 divided-difference Catalan values
