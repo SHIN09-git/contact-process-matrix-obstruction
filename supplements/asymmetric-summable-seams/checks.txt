@@ -1,0 +1,3 @@
+oriented cut rates 60
+overlapping directed seam association checks 15
+prefixed words from right-only seeds 1394
