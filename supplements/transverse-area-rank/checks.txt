@@ -1,0 +1,3 @@
+420 exact rational rank/Frobenius checks; 335 strict rational-log information bounds
+32 exact rational-log TV checks on noisy paired-bit products
+9 exact rational-log bit-coupling checks with asymmetric error probabilities
