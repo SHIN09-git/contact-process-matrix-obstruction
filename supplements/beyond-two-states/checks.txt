@@ -1,0 +1,7 @@
+component identity 1536
+rank-one occupied identities 560 400
+rank-one vacant identities 501 35 35 56
+Bernoulli symmetric identities 135 zero-mode drift 1/3
+rank-one detection identities 343
+period-3 hidden-chain average at n=65 > 0 1435/442721857769029238784
+literal hidden-chain counterexample 3 [0, 1, 2] 1
