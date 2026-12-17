@@ -1,0 +1,4 @@
+tied Jordan-gap phase averages and nonempty trace 24
+unbounded full-space gaps with stable visible spectra 248
+independent reflecting seam-series coefficients 8
+zero-flag-discard moments 51
