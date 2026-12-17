@@ -1,0 +1,2 @@
+45 triangular-grid exact identities through order 8; common cubic also reproduced
+6 independent backward path-vs-ring controls at rational rates, 4 nonzero eighth-order contrasts
