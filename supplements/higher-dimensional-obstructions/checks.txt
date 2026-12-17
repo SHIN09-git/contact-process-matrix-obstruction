@@ -1,0 +1,3 @@
+five-dimensional stationary matrix evaluations 128
+weighted square-root source/target comparisons 240
+same-length simultaneous edits (positive, negative and zero second modes) 64
