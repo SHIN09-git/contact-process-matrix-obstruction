@@ -1,0 +1,2 @@
+24000 single-clock derivatives; 7200 nested mixtures; 720 endpoint recursions
+350 exact conditioned inequalities on four small stationary rings with immigration
