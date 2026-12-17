@@ -1,0 +1,2 @@
+30 exact extremal span/interface geometry controls
+15 exact true finite-generator spaced Hankel controls
