@@ -1,0 +1,2 @@
+4 slice identities, 7 third-order profile identities, 2 nonsingular evaluations, exact pole
+14 exact contiguous coefficients, 11 raw controls, 36 exact raw-partition slice coefficients
