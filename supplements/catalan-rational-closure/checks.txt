@@ -1,0 +1,3 @@
+450 exact Faulhaber weighted merge checks
+5120 exact free/fixed merge and excluded-slice identities
+14160 exact split/shrink/singleton weight reconstructions
