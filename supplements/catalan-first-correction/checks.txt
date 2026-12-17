@@ -1,0 +1,3 @@
+512 exact finite-shape recursion/decomposition comparisons
+60 closed contiguous coefficients; 13 raw deletion/birth cross-checks
+13 exact determinant variations by independent column replacements
