@@ -1,0 +1,2 @@
+80 exact tilted finite-layer transfer/count-law controls (includes zero-birth selection)
+12 exact positive finite-layer variance controls
