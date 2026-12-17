@@ -1,0 +1,2 @@
+30 exact geometric-support enumerations and 90 primitive relations
+43 exact cyclic word classes across six relation patterns
