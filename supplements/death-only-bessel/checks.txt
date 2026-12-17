@@ -1,0 +1,9 @@
+lambda=1/2: [0.691660276122, 0.691660276123] contains the no-birth exponent
+lambda=  1: [0.544885982611, 0.544885982612] contains the no-birth exponent
+lambda=  2: [0.393057949846, 0.393057949847] contains the no-birth exponent
+lambda=  3: [0.311935719924, 0.311935719925] contains the no-birth exponent
+lambda=  5: [0.224294024580, 0.224294024581] contains the no-birth exponent
+lambda= 10: [0.135055198245, 0.135055198261] contains the no-birth exponent
+lambda= 70: [0.025283618426, 0.025288325786] contains the no-birth exponent
+lambda=200: [0.009369019727, 0.009395165256] contains the no-birth exponent
+512 exact shape factorizations, 520 Riccati/convolution coefficients, 48 positive no-birth minors
