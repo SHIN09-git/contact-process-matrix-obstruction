@@ -1,0 +1,2 @@
+196 exact centered two-gradient block variance controls
+44 exact stationary minorization/covariance controls
