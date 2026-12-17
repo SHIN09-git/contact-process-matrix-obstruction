@@ -1,0 +1,3 @@
+4096 exact occupancy-duration contraction controls
+18 exact occupation-simplex/Bessel coefficient controls
+1407 exact single-site bound controls
