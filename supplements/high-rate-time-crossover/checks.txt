@@ -1,0 +1,4 @@
+c=1: true microscopic limit of L*r_c/L enclosed by 853269/1000000, 85327/100000
+c=2: true microscopic limit of L*r_c/L enclosed by 1477621/1000000, 738811/500000
+c=5: true microscopic limit of L*r_c/L enclosed by 1286639/500000, 2573279/1000000
+30 exact Robin/Airy rescalings, 100 exact Poisson last-point coefficients
