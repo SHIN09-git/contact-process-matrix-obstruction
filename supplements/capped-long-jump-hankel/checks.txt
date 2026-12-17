@@ -1,0 +1,3 @@
+105 exact first-jet tests by independent generator diagonals
+22 exact finite-range anti-triangular contrast determinants
+all s=R-2, d=3 cases with R>=2 give a negative leading square
