@@ -1,0 +1,3 @@
+exact positive ninth-order Schur correction at the unique critical ratio
+28 exact eighth-order mixed-derivative rate grids, including 15 cubic-bias eliminations
+36 exact ninth-order common-bias rate grids, including 21 quartic-bias eliminations
