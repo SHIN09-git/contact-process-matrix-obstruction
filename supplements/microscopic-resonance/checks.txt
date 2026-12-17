@@ -1,0 +1,3 @@
+29 exact primitive cyclic-word counts
+9 exact independent centered-kernel convolution traces (orders 2--10)
+two explicit optimizing-weight shifts exactly verified
