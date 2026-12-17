@@ -1,0 +1,2 @@
+516 subset monotonicity controls, 248 exact directional-reflection controls
+40 exact tile-product comparisons, 280 in/out seam counts
