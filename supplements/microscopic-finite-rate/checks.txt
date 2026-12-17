@@ -1,0 +1,3 @@
+860 exact center-strip inclusion controls
+18 exact finite path direction-polynomial controls
+exact zero-tilt one-birth defect integral: 1/12
