@@ -1,0 +1,6 @@
+first literal lambda=2 counterexample window 3 [0, 1, 2] 5/24
+common reset sandwich and product bounds 961
+projective interval contractions 300
+shared reset ratio checks (two transfers) 240
+example g(1), sandwich factor, reset length 7/12 3/4 7
+finite-window bound via rational inequalities 1000000000000000000032 with r 16
