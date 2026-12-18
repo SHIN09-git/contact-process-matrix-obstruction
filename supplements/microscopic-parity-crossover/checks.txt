@@ -1,0 +1,3 @@
+14641 exact nonsymmetric-to-symmetric pair-edge comparison controls
+121 exact center/difference kinetic form controls
+4 exact Airy scaling controls
