@@ -1,0 +1,8 @@
+'Atlas.reps_subset' depends on axioms: [propext, Quot.sound]
+'Atlas.reps_cover' depends on axioms: [propext, Quot.sound]
+'Atlas.reps_pairwise' depends on axioms: [propext, Quot.sound]
+'Atlas.graph_relabel_reflexive' does not depend on any axioms
+'Atlas.graph_relabel_transitive' depends on axioms: [propext]
+'Atlas.graph_relabel_symmetric' depends on axioms: [Classical.choice]
+'Atlas.reps_exactly_one' depends on axioms: [propext, Quot.sound]
+'Atlas.signature_complete_on_universe' depends on axioms: [propext, Quot.sound]
