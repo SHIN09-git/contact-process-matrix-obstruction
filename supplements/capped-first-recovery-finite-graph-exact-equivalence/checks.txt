@@ -1,0 +1,3 @@
+Complete triangle invisible circulation: equivalent; accepted rows 34
+Two-site symmetric change: first order 1
+Five-site refined circulation: first order 7 witness (0, 1, 3, 4, 'Q', 2, 'Q', 'Q', 'Q', 'Q', 'Q', 'Q')
