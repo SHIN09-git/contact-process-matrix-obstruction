@@ -1,0 +1,4 @@
+atlas n 2 classes 3 safe 4 residue buckets 3 candidates 0
+atlas n 3 classes 16 safe 4 residue buckets 16 candidates 0
+atlas n 4 classes 218 safe 4 residue buckets 218 candidates 0
+atlas n 5 classes 9608 safe 4 residue buckets 9608 candidates 0
