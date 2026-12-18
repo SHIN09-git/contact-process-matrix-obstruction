@@ -1,0 +1,3 @@
+exact connected small-cap holding coefficient
+432 exact overlapping pair checks
+ordered factorial-moment conventions
