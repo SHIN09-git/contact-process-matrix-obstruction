@@ -1,0 +1,2 @@
+exact Laplace mass, variance, and weak-coupling coefficient controls
+44 exact commutator and Dirichlet energy controls
