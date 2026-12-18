@@ -1,0 +1,18 @@
+Published triples and Lean table match byte-for-byte
+'EdgeSubset.sweep_exact' depends on axioms: [propext, Quot.sound]
+'EdgeSubset.submasks_exact' depends on axioms: [propext, Quot.sound]
+'EdgeSubset.submasks_unique' depends on axioms: [propext, Quot.sound]
+'OrderEleven.table_shape' does not depend on any axioms
+'OrderEleven.triple_valid' does not depend on any axioms
+'OrderEleven.steiner_pairs' does not depend on any axioms
+'OrderEleven.edge_diagonal' depends on axioms: [propext]
+'OrderEleven.edge_symmetric' does not depend on any axioms
+'OrderEleven.degree_eighteen' does not depend on any axioms
+'OrderEleven.common_nine' does not depend on any axioms
+'OrderEleven.joined_size' does not depend on any axioms
+'OrderEleven.joined_unique' does not depend on any axioms
+'OrderEleven.joined_all' depends on axioms: [propext, Quot.sound]
+'OrderEleven.joined_degree' depends on axioms: [propext]
+'OrderEleven.joined_symmetric' depends on axioms: [propext]
+'OrderEleven.joined_loopless' depends on axioms: [propext]
+'OrderEleven.joined_distance_at_most_two' depends on axioms: [propext]
