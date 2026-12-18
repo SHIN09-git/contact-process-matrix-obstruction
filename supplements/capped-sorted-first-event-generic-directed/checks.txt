@@ -1,0 +1,4 @@
+symbolic shared pure-birth pair/K slopes and Wronskian verified
+exact nonzero common-clock spectrum resultants: n 3 pairs 3
+exact nonzero common-clock spectrum resultants: n 4 pairs 6
+exact nonzero common-clock spectrum resultants: n 5 pairs 10
