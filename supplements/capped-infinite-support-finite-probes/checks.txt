@@ -1,0 +1,3 @@
+four full-rank exact prefix checks
+600 opposite-parity path telescope checks
+19 delayed-support rank failures
