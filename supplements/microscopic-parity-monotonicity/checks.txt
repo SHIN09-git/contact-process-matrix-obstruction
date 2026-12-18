@@ -1,0 +1,3 @@
+6561 exact drift sign and differentiation checks
+18 exact sloping tangent checks
+810 strict covariance controls
