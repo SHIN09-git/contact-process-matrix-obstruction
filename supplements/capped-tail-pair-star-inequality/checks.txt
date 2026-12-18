@@ -1,0 +1,2 @@
+Exact association reductions: 243
+Exact finite-star positive subsolutions: 12
