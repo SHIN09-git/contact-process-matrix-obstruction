@@ -1,0 +1,2 @@
+1085 exact projected gradient and ray resistance checks
+124 exact reciprocal-weight decompositions and 31 positivity controls
