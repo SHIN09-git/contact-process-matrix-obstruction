@@ -1,0 +1,2 @@
+40 exact serial-cycle characteristic determinant checks
+24 exact coupled-feedback characteristic determinant checks
