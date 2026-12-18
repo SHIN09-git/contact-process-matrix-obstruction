@@ -1,0 +1,3 @@
+143 exact half-ray resistance checks
+31 homogeneous cutoff energy checks
+19 two-end scaling checks
