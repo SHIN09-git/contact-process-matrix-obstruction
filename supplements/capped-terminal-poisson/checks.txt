@@ -1,0 +1,2 @@
+500 exact terminal count-tail bounds
+99 exact boundary-and-near-pair count checks
