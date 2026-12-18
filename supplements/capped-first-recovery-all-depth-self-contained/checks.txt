@@ -1,0 +1,13 @@
+depth 0 strict-word 12 all-word monomial 16
+depth 1 strict-word -192 all-word monomial -384
+depth 2 strict-word 4800 all-word monomial 15360
+depth 3 strict-word -172800 all-word monomial -921600
+depth 4 strict-word 8467200 all-word monomial 77414400
+depth 5 strict-word -541900800 all-word monomial -8670412800
+explicit depth 0 vertices 4 order 5 raw matrix-power 56
+explicit depth 1 vertices 5 order 7 raw matrix-power -1704
+explicit depth 2 vertices 6 order 9 raw matrix-power 82320
+explicit depth 3 vertices 7 order 11 raw matrix-power -5785200
+explicit depth 4 vertices 8 order 13 raw matrix-power 557020800
+explicit depth 5 vertices 9 order 15 raw matrix-power -70358198400
+explicit depth 6 vertices 10 order 17 raw matrix-power 11282044435200
