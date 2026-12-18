@@ -1,0 +1,2 @@
+n=7 pair common-out-neighbor histograms {1: 21} [(0, 7), (1, 7), (2, 7)]
+exact occupancy/never-removed cut-state checks 4374
