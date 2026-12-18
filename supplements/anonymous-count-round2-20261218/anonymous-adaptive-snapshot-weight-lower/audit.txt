@@ -1,0 +1,5 @@
+n=8: max checked beta=6/2 unrestricted, 6/2 fixed ratio; counts=(60, 42) and (60, 42)
+n=16: max checked beta=9/2 unrestricted, 11/2 fixed ratio; counts=(225, 125) and (441, 216)
+n=32: max checked beta=14/2 unrestricted, 19/2 fixed ratio; counts=(1008, 420) and (3025, 1000)
+n=64: max checked beta=20/2 unrestricted, 30/2 fixed ratio; counts=(3630, 1155) and (16320, 3720)
+n=128: max checked beta=30/2 unrestricted, 49/2 fixed ratio; counts=(16320, 3720) and (105625, 15625)

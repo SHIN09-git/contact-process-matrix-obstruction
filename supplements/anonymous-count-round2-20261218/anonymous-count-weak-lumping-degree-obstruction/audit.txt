@@ -1,0 +1,1 @@
+36 exact composition-signature ranks; 243 two-class elimination controls

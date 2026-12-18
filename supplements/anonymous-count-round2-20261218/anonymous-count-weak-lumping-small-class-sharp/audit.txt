@@ -1,0 +1,1 @@
+exact symbolic linear system, all identities, cubic degree, and 1260 positive rational grid entries
