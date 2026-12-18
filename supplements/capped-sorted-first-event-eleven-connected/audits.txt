@@ -1,0 +1,3 @@
+equal individual core sums through ten and on support <=6 through eleven
+seven-core aggregate 36117360 36117360 triangle-weighted 92781026 92781012
+T^11 sigma^3 tau^8 relative-difference coefficient 512/41864773665
