@@ -1,0 +1,4 @@
+5440 exact expanding-node derivative sign controls
+435 exact Chebyshev endpoint derivative checks
+51 exact rounding and variance checks
+37 off-endpoint and Fejer mass controls
