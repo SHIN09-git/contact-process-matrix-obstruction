@@ -1,0 +1,3 @@
+exact primal polynomial integral
+125 positive rational Bernstein controls
+exact ODE moment, elementary energy, and dual checks
