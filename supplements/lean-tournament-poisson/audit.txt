@@ -1,0 +1,15 @@
+Exact rational audit (all displayed endpoints rounded outwards)
+arc differences (1, 2, 4) micro rows = 2187
+arc differences (1, 2, 3) micro rows = 2187
+blocks = 36 D = 3 N = 2 U_min = 26 lambda = 26/3
+cap T = 3/2, check time t = 1/2, x = lambda*T = 13
+B = vacancy at T, A = at least 3 first removals by t (p(t) <= 4)
+first certified absolute cutoff m = 46 (keep 0..45), bound <= 0.000000000000989954399
+first certified conditional cutoff m = 51 (keep 0..50), bound <= 0.000000000000584043833
+reported intervals use m = 60
+Poisson tail bound <= 0.000000000000000000002370
+Pr(B) in [0.00215343093919394, 0.00215343093919395]
+Pr(A and B) in [0.00143169798632318, 0.00143169798632319]
+Pr(A | B) in [0.66484508988205328, 0.66484508988205329]
+Pr(first pending removal > T) in [0.00091188196555451, 0.00091188196555452] (agrees with exp(-7))
+OK

@@ -1,0 +1,112 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Tournament.lean: OK
+Skeleton.lean: OK
+RationalSkeleton.lean: OK
+Checking Tournament
+'Tournament.cut_regular_half' depends on axioms: [propext, Quot.sound]
+'Tournament.block_rate' depends on axioms: [propext, Quot.sound]
+'Tournament.arcA_diag' depends on axioms: [propext, Quot.sound]
+'Tournament.arcB_diag' depends on axioms: [propext, Quot.sound]
+'Tournament.arcA_opp' depends on axioms: [propext, Quot.sound]
+'Tournament.arcB_opp' depends on axioms: [propext, Quot.sound]
+'Tournament.arcA_regular' depends on axioms: [propext, Quot.sound]
+'Tournament.arcB_regular' depends on axioms: [propext, Quot.sound]
+'Tournament.arcA_at_most_one' depends on axioms: [propext, Quot.sound]
+'Tournament.arcB_two' depends on axioms: [propext, Quot.sound]
+'Tournament.nonisomorphic' depends on axioms: [propext, Quot.sound]
+'Tournament.transition_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.seven_models_same_count_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.cut_regular' depends on axioms: [propext, Quot.sound]
+'Tournament.cut_any_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.regular_size' depends on axioms: [propext, Quot.sound]
+'Tournament.pullback_powers' depends on axioms: [propext]
+Checking Skeleton
+'Tournament.activate_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.seen_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.first_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.count_path_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.fine_row_mass' depends on axioms: [propext, Quot.sound]
+'Tournament.seven_count_paths_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.fine_positive' depends on axioms: [propext, Quot.sound]
+'Tournament.common_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.seven_normalized_paths_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RationalSkeleton
+'Tournament.scaledFine_explicit' depends on axioms: [propext, Quot.sound]
+'Tournament.scaled_row_mass' depends on axioms: [propext, Quot.sound]
+'Tournament.scaled_one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.scaled_count_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.seven_scaled_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.normalized_activation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.normalized_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.normalized_holding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.seven_rational_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.scaled_nonnegative' depends on axioms: [propext, Quot.sound]
+'Tournament.coveringRate_pos' depends on axioms: [propext, Quot.sound]
+'Tournament.scaled_common_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.clock_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.seven_any_positive_clock_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tournament.seven_finite_random_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Trajectories
+'ClockLift.chain_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rows
+'ClockLift.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.row_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.row_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.row_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.row_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.finite_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RealClock
+'ClockLift.physical_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.generator_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.counts_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.rational_counts_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TimeChange
+'ClockLift.PoissonLaw.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.meas_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.sample_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.meas_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.path_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.step_path_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.fdd_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.rational_path_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Grid
+'ClockLift.grid_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.poisson_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Truncation
+'ClockLift.poisson_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.tail_zero_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.geometric_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.event_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.conditional_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Support
+'ClockLift.chain_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.physical_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.pending_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Removal
+'ClockLift.meas_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.hit_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.hit_at_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.hit_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.meas_report' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.reported_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.conditional_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Survival
+'ClockLift.stay_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.no_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.stay_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PoissonMix
+'ClockLift.clock_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.poisson_pgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FirstLaw
+'ClockLift.initial_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.first_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Vacancy
+'ClockLift.chain_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.down_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.down_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockLift.vacancy_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Seven
+'ClockLift.seven_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK: all 13 extension modules and 3 upstream modules checked.

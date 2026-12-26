@@ -1,0 +1,6 @@
+.mathlib/
+.check.*/
+*.olean
+*.ilean
+*.trace
+__pycache__/
