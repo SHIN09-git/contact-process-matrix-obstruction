@@ -21,3 +21,9 @@
 - [十一阶图结构前置](https://github.com/SHIN09-git/contact-process-matrix-obstruction/tree/1b7f6378fdf94d24cb6a61b034f03f6ce0f72558/supplements/lean-eleventh-order-graph-foundations)、[全深度差分前置](https://github.com/SHIN09-git/contact-process-matrix-obstruction/tree/e6d7530ae75c15c36c9cc9a429a554f71014fe2d/supplements/lean-depth-contrast-foundations)及 [Atlas 轨道前置](https://github.com/SHIN09-git/contact-process-matrix-obstruction/tree/43b3d204c33aeba59da8086e905ae2eff4853625/supplements/lean-atlas-orbit-foundations)只验证各自列出的引理。未将十一阶相消、全深度观测定理或约 154 万条轨道的 C++ 枚举全部搬进内核。
 
 复跑命令和公理依赖在各证书目录；正有理钟证书用官方 Lean 4.24.0 执行 `sh verify.sh`。原论文从 TeX 源码用 XeLaTeX 编译两遍（需要 ctex 与 AMS 宏包）。精确数值、可复跑有限检查与正式化证明不是同一证据等级，也不代表外部同行评审。
+
+## 授权 / License
+
+本项目有权许可的原创研究材料采用 [MITNC-1.1](LICENSE)。[授权说明](LICENSING.md)列出了适用版本和例外。
+
+See [license scope, exceptions and covered snapshots](LICENSING.md).
